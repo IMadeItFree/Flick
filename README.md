@@ -1,6 +1,6 @@
 # Flick
 
-A free, offline camera-roll sorter for Android 11 and later. The APK is a beta for private testing. The project uses Android MediaStore and a bundled interface in Android System WebView. It has no ad SDK, account, subscription, analytics, or internet permission.
+A free, offline camera-roll sorter for Android 11 and later. [Download the Flick beta APK](https://github.com/IMadeItFree/Flick/releases/download/v1.0.0-beta.1/Flick.apk). The project uses Android MediaStore and a bundled interface in Android System WebView. It has no ad SDK, account, subscription, analytics, or internet permission.
 
 ## First run
 
