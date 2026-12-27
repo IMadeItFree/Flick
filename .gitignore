@@ -1,0 +1,25 @@
+# Signing credentials and machine-local config
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+pw
+signing/
+key.properties
+local.properties
+.env
+.env.*
+
+# Local build and test output
+*.apk
+*.idsig
+*.aab
+*.class
+build/
+shots/
+__pycache__/
+*.pyc
+.gradle/
+.idea/
+.DS_Store
