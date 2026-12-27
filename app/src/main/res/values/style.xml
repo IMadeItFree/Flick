@@ -1,0 +1,11 @@
+<resources>
+    <color name="base">#101012</color>
+    <color name="lime">#D6FF66</color>
+    <style name="FlickTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/base</item>
+        <item name="android:colorAccent">@color/lime</item>
+        <item name="android:statusBarColor">@color/base</item>
+        <item name="android:navigationBarColor">@color/base</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
